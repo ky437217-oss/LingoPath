@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-leaf: #58cc02;
+  --color-leaf-dark: #46a302;
+  --color-sky-brand: #1cb0f6;
+  --color-sky-brand-dark: #0e93d1;
+  --color-amber-brand: #ff9600;
+  --color-amber-brand-dark: #d97d00;
+  --color-coral-brand: #ff4b4b;
+  --color-coral-brand-dark: #d93535;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #f7f9f8;
+  color: #18221e;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+/* Tactile 3D-edge buttons inspired by joyful language apps */
+.btn-tactile {
+  transition: transform 110ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 110ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+.btn-tactile:active:not(:disabled) {
+  transform: translateY(3px);
+}
+
+.btn-leaf {
+  background-color: #58cc02;
+  color: #ffffff;
+  box-shadow: 0 4px 0 #46a302;
+}
+.btn-leaf:hover:not(:disabled) {
+  background-color: #61dc04;
+}
+.btn-leaf:active:not(:disabled) {
+  box-shadow: 0 1px 0 #46a302;
+}
+
+.btn-sky {
+  background-color: #1cb0f6;
+  color: #ffffff;
+  box-shadow: 0 4px 0 #0e93d1;
+}
+.btn-sky:hover:not(:disabled) {
+  background-color: #29bbfd;
+}
+.btn-sky:active:not(:disabled) {
+  box-shadow: 0 1px 0 #0e93d1;
+}
+
+.btn-coral {
+  background-color: #ff4b4b;
+  color: #ffffff;
+  box-shadow: 0 4px 0 #d93535;
+}
+.btn-coral:hover:not(:disabled) {
+  background-color: #ff5d5d;
+}
+.btn-coral:active:not(:disabled) {
+  box-shadow: 0 1px 0 #d93535;
+}
+
+.btn-neutral {
+  background-color: #ffffff;
+  color: #18221e;
+  border: 1.5px solid #dde4e0;
+  box-shadow: 0 3px 0 #dde4e0;
+}
+.btn-neutral:hover:not(:disabled) {
+  background-color: #f3f7f5;
+}
+.btn-neutral:active:not(:disabled) {
+  box-shadow: 0 1px 0 #dde4e0;
+}
+
+.node-shadow-leaf {
+  box-shadow: 0 6px 0 #46a302;
+}
+.node-shadow-leaf:active {
+  box-shadow: 0 2px 0 #46a302;
+}
+
+.node-shadow-sky {
+  box-shadow: 0 6px 0 #0e93d1;
+}
+.node-shadow-sky:active {
+  box-shadow: 0 2px 0 #0e93d1;
+}
+
+.node-shadow-amber {
+  box-shadow: 0 6px 0 #d97d00;
+}
+.node-shadow-amber:active {
+  box-shadow: 0 2px 0 #d97d00;
+}
+
+.node-shadow-locked {
+  box-shadow: 0 6px 0 #cfd8d3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-tactile,
+  .animate-bounce-gentle,
+  .animate-pop-in {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@keyframes bounce-gentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-bounce-gentle {
+  animation: bounce-gentle 2.4s ease-in-out infinite;
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.95) translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-pop-in {
+  animation: pop-in 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

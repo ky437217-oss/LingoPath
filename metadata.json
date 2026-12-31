@@ -1,0 +1,6 @@
+{
+  "name": "LingoPath",
+  "description": "Gamified language learning path with interactive exercises, practice flashcards, guidebooks, and real-time speech-to-speech live translation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
